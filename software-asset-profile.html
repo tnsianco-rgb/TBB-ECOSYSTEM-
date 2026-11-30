@@ -1,427 +1,106 @@
-
-<!-- TBB SOFTWARE CAPABILITIES -->
-
-<section id="tbb-software-capabilities">
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore the TBB Software environment: structured number processing, deployment management, progression tracking, money positioning, operational visibility and guided onboarding.">
+<title>TBB Ecosystem | Software Assets</title>
 <style>
-#tbb-software-capabilities {
-  background: #101010;
-  color: #f4f4f4;
-  padding: 65px 25px;
-  font-family: Arial, sans-serif;
-}
-
-#tbb-software-capabilities .cap-container {
-  max-width: 1100px;
-  margin: auto;
-}
-
-#tbb-software-capabilities .cap-label {
-  color: #70aaff;
-  font-size: 12px;
-  letter-spacing: 3px;
-  margin-bottom: 18px;
-  text-transform: uppercase;
-}
-
-#tbb-software-capabilities h2 {
-  font-size: clamp(28px, 4vw, 44px);
-  line-height: 1.2;
-  margin-bottom: 20px;
-}
-
-#tbb-software-capabilities .cap-intro {
-  max-width: 780px;
-  color: #c9c9c9;
-  font-size: 17px;
-  line-height: 1.8;
-  margin-bottom: 40px;
-}
-
-#tbb-software-capabilities .cap-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 18px;
-}
-
-#tbb-software-capabilities .cap-card {
-  background: #181818;
-  border: 1px solid #303030;
-  border-radius: 12px;
-  padding: 28px;
-}
-
-#tbb-software-capabilities .cap-card h3 {
-  color: #70aaff;
-  font-size: 19px;
-  margin-bottom: 12px;
-}
-
-#tbb-software-capabilities .cap-card p {
-  color: #c9c9c9;
-  font-size: 15px;
-  line-height: 1.75;
-  margin: 0;
-}
-
-@media (max-width: 600px) {
-  #tbb-software-capabilities {
-    padding: 45px 20px;
-  }
-
-  #tbb-software-capabilities .cap-grid {
-    grid-template-columns: 1fr;
-  }
-}
+:root{--bg:#090a0c;--panel:#141619;--panel2:#191c20;--blue:#0b2850;--blue2:#123765;--gold:#d3ad55;--gold2:#f0d58a;--text:#f1f3f5;--muted:#aab0b8;--line:rgba(255,255,255,.09);--green:#75d69b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}.topbar{position:sticky;top:0;z-index:20;background:rgba(8,9,11,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 0}.brand{font-weight:800;letter-spacing:.12em;font-size:13px}.brand span{color:var(--gold)}.navlinks{display:flex;gap:22px;align-items:center;font-size:13px;color:#c6cbd1}.navlinks a:hover{color:var(--gold2)}.nav-cta{border:1px solid rgba(211,173,85,.55);padding:9px 14px;border-radius:6px;color:var(--gold2)}.menu-btn{display:none;background:none;color:white;border:1px solid var(--line);border-radius:5px;padding:8px 10px;font-size:18px}
+section{padding:76px 0;scroll-margin-top:75px}.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}.hero{background:linear-gradient(125deg,#0c2547,#0a1930 58%,#0b1019);padding:88px 0 78px}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:center}.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.08;letter-spacing:-.035em;margin:0 0 22px}.hero p{max-width:670px;color:#c6d0dd;font-size:17px}.hero-note{margin-top:28px;padding:18px 20px;border-left:2px solid var(--gold);background:rgba(255,255,255,.045);color:#dce4ed;font-size:14px}.hero-visual{border:1px solid rgba(211,173,85,.26);border-radius:16px;padding:28px;background:rgba(5,10,18,.45);box-shadow:0 25px 60px rgba(0,0,0,.22)}.visual-title{font-size:11px;letter-spacing:.18em;color:#9cb5d2}.visual-line{height:1px;background:var(--line);margin:18px 0}.mini-metrics{display:grid;grid-template-columns:1fr 1fr;gap:12px}.metric{padding:15px;border:1px solid var(--line);background:rgba(255,255,255,.035);border-radius:9px}.metric strong{display:block;font-size:22px;color:var(--gold2)}.metric small{font-size:11px;color:var(--muted)}.metric.wide{grid-column:span 2}
+.section-head{max-width:740px;margin-bottom:32px}.section-head h2{font-size:clamp(27px,4vw,40px);line-height:1.18;letter-spacing:-.025em;margin:0 0 15px}.section-head p{color:var(--muted);margin:0}.capabilities{background:#0b0c0e}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{background:linear-gradient(145deg,#17191c,#121315);border:1px solid rgba(255,255,255,.06);border-radius:12px;padding:24px}.card h3{color:#79a9ed;font-size:16px;margin:0 0 10px}.card p{color:#c0c4ca;font-size:14px;margin:0}.card .num{font-size:11px;color:var(--gold);letter-spacing:.1em;margin-bottom:12px;display:block}
+.intro{background:linear-gradient(135deg,#0a2141,#0d2c54 70%,#0b1c35)}.intro-box{padding:26px;border-left:2px solid var(--gold);background:rgba(255,255,255,.045);color:#d8e3f1;margin-top:28px;border-radius:0 8px 8px 0}.intro h2{font-size:clamp(30px,4vw,45px);line-height:1.15;margin:0 0 18px}.intro p{color:#d0d9e5;max-width:800px}
+.onboarding{background:#0b0c0e}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{border:1px solid var(--line);background:var(--panel);border-radius:11px;padding:23px}.step-number{color:var(--gold);font-size:12px;letter-spacing:.15em}.step h3{font-size:16px;margin:9px 0}.step p{font-size:13px;color:var(--muted);margin:0}.step-footer{margin-top:28px;color:#e1e6ed;font-weight:600;letter-spacing:.03em}
+.showcase{background:#101214}.showcase-panel{border:1px dashed rgba(211,173,85,.45);border-radius:12px;padding:32px;text-align:center;background:radial-gradient(circle at top,rgba(18,55,101,.35),transparent 65%),#141619}.showcase-panel h3{margin:0 0 10px}.showcase-panel p{max-width:720px;margin:0 auto;color:var(--muted);font-size:14px}.showcase-tags{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:22px}.showcase-tags span{border:1px solid var(--line);padding:7px 10px;border-radius:20px;color:#b9c3cf;font-size:11px}
+.purchase{background:#090a0c}.purchase-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center}.purchase-copy h2{font-size:clamp(30px,4vw,43px);line-height:1.15;margin:0 0 16px}.purchase-copy p{color:var(--muted)}.feature-list{list-style:none;padding:0;margin:24px 0}.feature-list li{padding:7px 0;color:#d5d8dd;font-size:14px}.feature-list li:before{content:'✓';color:var(--gold);margin-right:10px}.price-card{border:1px solid rgba(211,173,85,.35);border-radius:14px;padding:30px;background:linear-gradient(145deg,#17191c,#101113);text-align:center}.price-label{color:var(--gold);font-size:11px;letter-spacing:.18em;text-transform:uppercase}.price{font-size:44px;font-weight:800;margin:10px 0 0}.price-note{font-size:12px;color:var(--muted)}.buy-btn{display:block;margin:22px auto 12px;padding:14px 18px;background:linear-gradient(180deg,#dfbd68,#bd943d);color:#17130a;font-weight:800;border-radius:7px;letter-spacing:.06em;text-transform:uppercase;font-size:12px}.buy-btn:hover{filter:brightness(1.08)}.purchase-steps{border-top:1px solid var(--line);margin-top:24px;padding-top:18px;text-align:left;font-size:12px;color:#c0c4ca}.purchase-steps div{margin:8px 0}
+.access{background:#0c1f39}.access-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.access-card{padding:22px;border-radius:10px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.04)}.access-card h3{margin:10px 0;font-size:16px}.access-card p{margin:0;color:#b9c7d8;font-size:13px}.access-icon{font-size:12px;color:var(--gold);letter-spacing:.15em}
+.faq{background:#0b0c0e}.faq-list{display:grid;gap:12px}.faq-item{border:1px solid var(--line);border-radius:9px;background:var(--panel);padding:20px}.faq-item h3{font-size:15px;margin:0 0 8px}.faq-item p{color:var(--muted);font-size:13px;margin:0}.footer{border-top:1px solid var(--line);padding:28px 0;background:#070809;color:#9da3aa;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-brand{color:#e5e7e9;letter-spacing:.12em;font-weight:700}.footer-links{display:flex;gap:18px;flex-wrap:wrap}.footer-links a:hover{color:var(--gold2)}
+@media(max-width:800px){.hero-grid,.purchase-grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.hero{padding:64px 0}.navlinks{gap:12px;font-size:12px}}
+@media(max-width:560px){.nav{padding:12px 0}.menu-btn{display:block}.navlinks{display:none;position:absolute;left:0;right:0;top:56px;padding:18px 4%;background:#0b0c0e;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.nav-cta{display:inline-block}.cards{grid-template-columns:1fr}.steps,.access-grid{grid-template-columns:1fr}.hero h1{font-size:37px}.hero-visual{padding:20px}section{padding:56px 0}.price{font-size:38px}}
 </style>
-
-<div class="cap-container">
-
-<div class="cap-label">
-THE TBB OPERATING ENVIRONMENT
-</div>
-
-<h2>Everything Has a Place.<br>Every Stage Has a Record.</h2>
-
-<p class="cap-intro">
-TBB brings the essential elements of Bonus Ball execution into one dedicated software environment. From processing starting numbers to managing deployment, progression and capital positioning, the system is designed to keep the operation organized and visible.
-</p>
-
-<div class="cap-grid">
-
-<div class="cap-card">
-<h3>Number Processing</h3>
-<p>
-Input your six numbers and use the TBB framework to expand and structure them into a deployment universe. Guided starting structures are also available to help new users get underway.
-</p>
-</div>
-
-<div class="cap-card">
-<h3>Deployment Management</h3>
-<p>
-Manage your deployment structure through the software environment, with defined execution configurations and organized operational outputs.
-</p>
-</div>
-
-<div class="cap-card">
-<h3>Progression Management</h3>
-<p>
-Follow your progression stages through a defined protocol. Keep track of stage movement and the progression position as your operation develops.
-</p>
-</div>
-
-<div class="cap-card">
-<h3>Money Positioning System</h3>
-<p>
-Monitor capital positioning, deployment amounts, cumulative exposure and projected figures before and during execution.
-</p>
-</div>
-
-<div class="cap-card">
-<h3>Operational Dashboard</h3>
-<p>
-Bring key operational information together, including execution stage, deployment status, detection, capacity and cycle progress.
-</p>
-</div>
-
-<div class="cap-card">
-<h3>Log History</h3>
-<p>
-Maintain a record of operational activity and review previous deployments and progression history rather than relying on memory.
-</p>
-</div>
-
-</div>
-</div>
-</section>
-
-<!-- END TBB SOFTWARE CAPABILITIES -->
-
-<!-- TBB SOFTWARE PURCHASE SECTION -->
-<!-- TBB SOFTWARE ASSETS INTRO -->
-
-<section id="tbb-software-intro">
-
-<style>
-#tbb-software-intro {
-    background: linear-gradient(135deg, #06152c, #0b2a56);
-    padding: 65px 25px;
-    font-family: Arial, sans-serif;
-    color: #ffffff;
-}
-
-#tbb-software-intro .intro-container {
-    max-width: 1100px;
-    margin: auto;
-}
-
-#tbb-software-intro .intro-label {
-    color: #70aaff;
-    font-size: 12px;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    margin-bottom: 20px;
-}
-
-#tbb-software-intro h1 {
-    font-size: clamp(32px, 5vw, 54px);
-    line-height: 1.15;
-    margin-bottom: 22px;
-}
-
-#tbb-software-intro .intro-text {
-    max-width: 750px;
-    color: #c9d5e5;
-    font-size: 17px;
-    line-height: 1.8;
-}
-
-#tbb-software-intro .intro-highlight {
-    margin-top: 35px;
-    padding: 25px;
-    border-left: 3px solid #d5ae55;
-    background: rgba(255,255,255,0.04);
-    font-size: 16px;
-    line-height: 1.7;
-}
-
-@media(max-width:600px) {
-    #tbb-software-intro {
-        padding: 45px 20px;
-    }
-}
-</style>
-
-<div class="intro-container">
-
-<div class="intro-label">
-TBB ECOSYSTEM · SOFTWARE ASSETS
-</div>
-
-<h1>
-A Framework Built for Structured Execution.
-</h1>
-
-<p class="intro-text">
-The TBB Software environment brings number processing,
-deployment management, progression tracking and
-financial positioning together into one dedicated
-operational system.
-</p>
-
-<div class="intro-highlight">
-From structured starting numbers to deployment,
-progression management and operational tracking —
-TBB provides an environment designed to help you
-manage your process with greater organization and visibility.
-</div>
-
-</div>
-</section>
-
-<!-- END TBB SOFTWARE ASSETS INTRO -->
-
-<section id="tbb-software-purchase">
-  <style>
-    #tbb-software-purchase {
-      padding: 55px 20px;
-      background: #101010;
-      font-family: Arial, sans-serif;
-      color: #f4f4f4;
-    }
-
-    #tbb-software-purchase * {
-      box-sizing: border-box;
-    }
-
-    #tbb-software-purchase .purchase-container {
-      max-width: 1000px;
-      margin: auto;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 35px;
-      align-items: center;
-    }
-
-    #tbb-software-purchase .purchase-info {
-      padding: 15px 5px;
-    }
-
-    #tbb-software-purchase .purchase-label {
-      color: #d5ae55;
-      text-transform: uppercase;
-      letter-spacing: 3px;
-      font-size: 12px;
-      margin-bottom: 18px;
-    }
-
-    #tbb-software-purchase h2 {
-      font-size: clamp(28px, 4vw, 42px);
-      line-height: 1.15;
-      margin: 0 0 18px;
-      color: #ffffff;
-    }
-
-    #tbb-software-purchase .purchase-description {
-      color: #bdbdbd;
-      line-height: 1.8;
-      font-size: 15px;
-      margin-bottom: 25px;
-    }
-
-    #tbb-software-purchase .purchase-features {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-
-    #tbb-software-purchase .purchase-features li {
-      margin: 14px 0;
-      font-size: 14px;
-      color: #e3e3e3;
-    }
-
-    #tbb-software-purchase .purchase-features li::before {
-      content: "✓";
-      color: #d5ae55;
-      font-weight: bold;
-      margin-right: 12px;
-    }
-
-    #tbb-software-purchase .purchase-card {
-      background: linear-gradient(145deg, #1c1c1c, #111111);
-      border: 1px solid #8d7137;
-      border-radius: 14px;
-      padding: 35px 28px;
-      text-align: center;
-      box-shadow: 0 10px 35px rgba(0,0,0,0.35);
-    }
-
-    #tbb-software-purchase .card-top {
-      color: #d5ae55;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      font-size: 12px;
-      margin-bottom: 15px;
-    }
-
-    #tbb-software-purchase .price {
-      color: #ffffff;
-      font-size: 42px;
-      font-weight: 700;
-      margin: 5px 0;
-    }
-
-    #tbb-software-purchase .price-note {
-      font-size: 13px;
-      color: #a7a7a7;
-      margin-bottom: 25px;
-    }
-
-    #tbb-software-purchase .purchase-button {
-      display: block;
-      width: 100%;
-      padding: 16px 20px;
-      background: linear-gradient(135deg, #d8b45c, #a78032);
-      color: #111111;
-      font-size: 14px;
-      font-weight: bold;
-      text-decoration: none;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      border-radius: 7px;
-      transition: 0.25s ease;
-    }
-
-    #tbb-software-purchase .purchase-button:hover {
-      transform: translateY(-2px);
-      filter: brightness(1.1);
-    }
-
-    #tbb-software-purchase .secure-note {
-      margin-top: 18px;
-      color: #929292;
-      font-size: 12px;
-      line-height: 1.7;
-    }
-
-    #tbb-software-purchase .access-steps {
-      border-top: 1px solid #333;
-      margin-top: 25px;
-      padding-top: 20px;
-      text-align: left;
-    }
-
-    #tbb-software-purchase .access-steps p {
-      color: #d0d0d0;
-      font-size: 12px;
-      margin: 10px 0;
-    }
-
-    @media (max-width: 720px) {
-      #tbb-software-purchase .purchase-container {
-        grid-template-columns: 1fr;
-        gap: 20px;
-      }
-
-      #tbb-software-purchase {
-        padding: 40px 16px;
-      }
-
-      #tbb-software-purchase .purchase-card {
-        padding: 30px 22px;
-      }
-    }
-  </style>
-
-  <div class="purchase-container">
-
-    <!-- LEFT: SOFTWARE INFORMATION -->
-    <div class="purchase-info">
-      <div class="purchase-label">TBB Ecosystem · Software Access</div>
-
-      <h2>Structured Execution.<br>Complete Control.</h2>
-
-      <p class="purchase-description">
-        Access the TBB software system designed to bring structure,
-        deployment management, progression tracking and operational
-        visibility into one unified environment.
-      </p>
-
-      <ul class="purchase-features">
-        <li>Integrated TBB execution dashboard</li>
-        <li>Structured deployment management</li>
-        <li>Progression and capital tracking</li>
-        <li>Operational monitoring and history</li>
-        <li>Software access following purchase verification</li>
-      </ul>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#top">TBB <span>ECOSYSTEM</span></a>
+    <button class="menu-btn" aria-label="Open navigation" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#overview">Overview</a><a href="#capabilities">Capabilities</a><a href="#getting-started">Getting Started</a><a href="#showcase">Software Showcase</a><a href="#access">Access</a><a class="nav-cta" href="#purchase">Purchase</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+<section class="hero" id="overview">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">TBB Ecosystem · Software Assets</div>
+      <h1>A Framework Built for Structured Execution.</h1>
+      <p>The TBB Software environment brings number processing, deployment management, progression tracking and financial positioning together into one dedicated operational system.</p>
+      <div class="hero-note">From structured starting numbers to deployment, progression management and operational tracking — TBB provides an environment designed to help you manage your process with greater organization and visibility.</div>
     </div>
-
-    <!-- RIGHT: PURCHASE CARD -->
-    <div class="purchase-card">
-      <div class="card-top">Full Software Access</div>
-
-      <div class="price">R1,497</div>
-
-      <div class="price-note">One-time purchase</div>
-
-      <!-- REPLACE THE LINK BELOW WITH YOUR PAYMENT URL -->
-      <a href="YOUR-PAYMENT-LINK-HERE"
-         class="purchase-button">
-        Purchase Software
-      </a>
-
-      <div class="secure-note">
-        Secure purchase · Access verification · Private delivery
-      </div>
-
-      <div class="access-steps">
-        <p>01 — Complete your purchase</p>
-        <p>02 — Payment is verified</p>
-        <p>03 — Receive your private software access</p>
+    <div class="hero-visual" aria-label="Illustrative software system overview">
+      <div class="visual-title">TBB OPERATING ENVIRONMENT</div><div class="visual-line"></div>
+      <div class="mini-metrics">
+        <div class="metric"><strong>01</strong><small>Number Processing</small></div><div class="metric"><strong>02</strong><small>Deployment Structure</small></div>
+        <div class="metric"><strong>03</strong><small>Progression Tracking</small></div><div class="metric"><strong>04</strong><small>Money Positioning</small></div>
+        <div class="metric wide"><strong>Unified Environment</strong><small>Dashboard · Monitoring · History</small></div>
       </div>
     </div>
-
   </div>
 </section>
-<!-- END TBB SOFTWARE PURCHASE SECTION -->
+<section class="capabilities" id="capabilities">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">The TBB Operating Environment</div><h2>Everything Has a Place.<br>Every Stage Has a Record.</h2><p>TBB brings the essential elements of Bonus Ball execution into one dedicated software environment. From processing starting numbers to managing deployment, progression and capital positioning, the system is designed to keep operation organized and visible.</p></div>
+    <div class="cards">
+      <article class="card"><span class="num">CAPABILITY 01</span><h3>Number Processing</h3><p>Input your six numbers and use the TBB framework to expand and structure them into a deployment universe. Guided starting structures are also available to help new users get underway.</p></article>
+      <article class="card"><span class="num">CAPABILITY 02</span><h3>Deployment Management</h3><p>Manage your deployment structure through the software environment, with defined execution configurations and organized operational outputs.</p></article>
+      <article class="card"><span class="num">CAPABILITY 03</span><h3>Progression Management</h3><p>Follow your progression stages through a defined protocol. Keep track of stage movement and the progression position as your operation develops.</p></article>
+      <article class="card"><span class="num">CAPABILITY 04</span><h3>Money Positioning System</h3><p>Monitor capital positioning, deployment amounts, cumulative exposure and projected figures before and during execution.</p></article>
+      <article class="card"><span class="num">CAPABILITY 05</span><h3>Operational Dashboard</h3><p>Bring key operational information together, including execution stage, deployment status, detection, capacity and cycle progress.</p></article>
+      <article class="card"><span class="num">CAPABILITY 06</span><h3>Log History</h3><p>Maintain a record of operational activity and review previous deployments and progression history rather than relying on memory.</p></article>
+    </div>
+  </div>
+</section>
+<section class="intro" id="framework">
+  <div class="wrap"><div class="eyebrow">The TBB Framework</div><h2>Structure Your Operation.<br>Keep Your Position in View.</h2><p>TBB is built around a defined execution framework. Numbers are processed into deployment structures, operational stages are managed through a progression protocol, and money positioning is monitored within the same environment.</p><div class="intro-box">The framework brings the working components together — giving you one place to structure, execute, monitor and review your operation.</div></div>
+</section>
+<section class="onboarding" id="getting-started">
+  <div class="wrap"><div class="section-head"><div class="eyebrow">Guided Onboarding</div><h2>Start With Guidance.<br>Build Through Experience.</h2><p>New users can begin with guided starting structures and learn the software environment through practical use, gradually building familiarity and confidence with the framework.</p></div>
+  <div class="steps">
+    <article class="step"><div class="step-number">STEP 01</div><h3>Start With Guidance</h3><p>Begin with TBB-structured starting numbers and an entry point into the expansion and deployment process.</p></article>
+    <article class="step"><div class="step-number">STEP 02</div><h3>Learn the Structure</h3><p>Familiarize yourself with the framework, its deployment configurations and the way the software organizes the operation.</p></article>
+    <article class="step"><div class="step-number">STEP 03</div><h3>Gain Experience</h3><p>Use the system, follow the defined process and observe operational activity as you become more familiar with the environment.</p></article>
+    <article class="step"><div class="step-number">STEP 04</div><h3>Develop Independence</h3><p>As experience grows, create, structure and manage your own numbers and deployments within the software.</p></article>
+  </div><div class="step-footer">Guided entry. Practical experience. Independent capability.</div></div>
+</section>
+<section class="showcase" id="showcase">
+  <div class="wrap"><div class="section-head"><div class="eyebrow">Software Showcase</div><h2>See the System in Operation.</h2><p>Explore the interface, dashboard and workflow through authentic views of the TBB software.</p></div>
+  <div class="showcase-panel"><h3>Software Walkthrough &amp; Screenshots</h3><p>This area is reserved for genuine screenshots or recorded demonstrations from the working TBB application. Interface images will be added here so visitors can see the actual software rather than illustrative mockups.</p><div class="showcase-tags"><span>Dashboard</span><span>Input Panel</span><span>Engine Output</span><span>Progression Tracker</span><span>Money Positioning</span><span>Log History</span></div></div>
+  </div>
+</section>
+<section class="purchase" id="purchase">
+  <div class="wrap purchase-grid">
+    <div class="purchase-copy"><div class="eyebrow">TBB Ecosystem · Software Access</div><h2>Structured Execution.<br>Complete Control.</h2><p>Access the TBB software system designed to bring structure, deployment management, progression tracking and operational visibility into one unified environment.</p><ul class="feature-list"><li>Integrated TBB execution dashboard</li><li>Structured deployment management</li><li>Progression and capital tracking</li><li>Operational monitoring and history</li><li>Software access following purchase verification</li></ul></div>
+    <div class="price-card"><div class="price-label">Full Software Access</div><div class="price">R1,497</div><div class="price-note">One-time purchase</div><a class="buy-btn" href="YOUR-PAYMENT-LINK-HERE">Purchase Software</a><div class="price-note">Secure purchase · Access verification · Private delivery</div><div class="purchase-steps"><div>01 — Complete your purchase</div><div>02 — Payment is verified</div><div>03 — Receive your private software access</div></div></div>
+  </div>
+</section>
+<section class="access" id="access">
+  <div class="wrap"><div class="section-head"><div class="eyebrow">Access &amp; Delivery</div><h2>Your Purchase. Your Private Access.</h2><p>Software access follows the purchase verification process. The delivery procedure will be communicated through the designated private access channel.</p></div>
+  <div class="access-grid"><article class="access-card"><div class="access-icon">01 · PURCHASE</div><h3>Complete Checkout</h3><p>Use the purchase link to complete your software order through the designated payment process.</p></article><article class="access-card"><div class="access-icon">02 · VERIFICATION</div><h3>Payment Confirmation</h3><p>Your payment is checked and confirmed before software access is issued.</p></article><article class="access-card"><div class="access-icon">03 · DELIVERY</div><h3>Private Access</h3><p>Once verified, you receive the instructions required to obtain your software access privately.</p></article></div>
+  </div>
+</section>
+<section class="faq" id="faq">
+  <div class="wrap"><div class="section-head"><div class="eyebrow">Questions</div><h2>Before You Begin.</h2><p>A few practical details about getting started with the TBB software environment.</p></div>
+  <div class="faq-list"><article class="faq-item"><h3>What is the TBB Software?</h3><p>A software environment for structuring Bonus Ball execution, managing deployment, monitoring progression and positioning capital within a defined framework.</p></article><article class="faq-item"><h3>Do I need to know how to use the framework before purchasing?</h3><p>No prior familiarity is required to begin the guided entry process. Starting structures and an onboarding path are available to help new users learn the environment.</p></article><article class="faq-item"><h3>What does the purchase cost?</h3><p>Full software access is listed at R1,497 as a one-time purchase.</p></article><article class="faq-item"><h3>How is access delivered?</h3><p>Access is issued privately after the purchase has been completed and payment verified. Delivery instructions are provided through the designated channel.</p></article><article class="faq-item"><h3>What equipment and connection will I need?</h3><p>A computer and a reliable internet connection are the practical starting point. Exact platform compatibility and system requirements should be confirmed before purchase if you have a specific device.</p></article></div>
+  </div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-row"><div><div class="footer-brand">TBB ECOSYSTEM</div><div>Structure · Execute · Complete</div></div><nav class="footer-links"><a href="#overview">Overview</a><a href="#capabilities">Capabilities</a><a href="#getting-started">Getting Started</a><a href="#showcase">Showcase</a><a href="#purchase">Purchase</a><a href="#faq">Questions</a></nav></div></footer>
+<script>
+// Close mobile navigation after selecting a section.
+document.querySelectorAll('.navlinks a').forEach(link=>link.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('open')));
+</script>
+</body>
+</html>
+
