@@ -12,7 +12,7 @@ section{padding:76px 0;scroll-margin-top:75px}.eyebrow{font-size:11px;letter-spa
 .section-head{max-width:740px;margin-bottom:32px}.section-head h2{font-size:clamp(27px,4vw,40px);line-height:1.18;letter-spacing:-.025em;margin:0 0 15px}.section-head p{color:var(--muted);margin:0}.capabilities{background:#0b0c0e}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{background:linear-gradient(145deg,#17191c,#121315);border:1px solid rgba(255,255,255,.06);border-radius:12px;padding:24px}.card h3{color:#79a9ed;font-size:16px;margin:0 0 10px}.card p{color:#c0c4ca;font-size:14px;margin:0}.card .num{font-size:11px;color:var(--gold);letter-spacing:.1em;margin-bottom:12px;display:block}
 .intro{background:linear-gradient(135deg,#0a2141,#0d2c54 70%,#0b1c35)}.intro-box{padding:26px;border-left:2px solid var(--gold);background:rgba(255,255,255,.045);color:#d8e3f1;margin-top:28px;border-radius:0 8px 8px 0}.intro h2{font-size:clamp(30px,4vw,45px);line-height:1.15;margin:0 0 18px}.intro p{color:#d0d9e5;max-width:800px}
 .onboarding{background:#0b0c0e}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{border:1px solid var(--line);background:var(--panel);border-radius:11px;padding:23px}.step-number{color:var(--gold);font-size:12px;letter-spacing:.15em}.step h3{font-size:16px;margin:9px 0}.step p{font-size:13px;color:var(--muted);margin:0}.step-footer{margin-top:28px;color:#e1e6ed;font-weight:600;letter-spacing:.03em}
-.showcase{background:#101214}.showcase-panel{border:1px dashed rgba(211,173,85,.45);border-radius:12px;padding:32px;text-align:center;background:radial-gradient(circle at top,rgba(18,55,101,.35),transparent 65%),#141619}.showcase-panel h3{margin:0 0 10px}.showcase-panel p{max-width:720px;margin:0 auto;color:var(--muted);font-size:14px}.showcase-tags{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:22px}.showcase-tags span{border:1px solid var(--line);padding:7px 10px;border-radius:20px;color:#b9c3cf;font-size:11px}
+.showcase{background:#101214}.showcase-media-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}.showcase-media-card{min-width:0;overflow:hidden;border:1px solid rgba(211,173,85,.28);border-radius:12px;background:linear-gradient(145deg,#17191c,#101214);box-shadow:0 18px 42px rgba(0,0,0,.22)}.showcase-media-card img,.showcase-media-card video{display:block;width:100%;height:auto;background:#080a0d}.showcase-media-card figcaption{padding:14px 16px;color:#cbd2dc;font-size:13px;text-align:center;border-top:1px solid var(--line)}.showcase-tags{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin-top:22px}.showcase-tags span{border:1px solid var(--line);padding:7px 10px;border-radius:20px;color:#b9c3cf;font-size:11px}
 .purchase{background:#090a0c}.purchase-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center}.purchase-copy h2{font-size:clamp(30px,4vw,43px);line-height:1.15;margin:0 0 16px}.purchase-copy p{color:var(--muted)}.feature-list{list-style:none;padding:0;margin:24px 0}.feature-list li{padding:7px 0;color:#d5d8dd;font-size:14px}.feature-list li:before{content:'✓';color:var(--gold);margin-right:10px}.price-card{border:1px solid rgba(211,173,85,.35);border-radius:14px;padding:30px;background:linear-gradient(145deg,#17191c,#101113);text-align:center}.price-label{color:var(--gold);font-size:11px;letter-spacing:.18em;text-transform:uppercase}.price{font-size:44px;font-weight:800;margin:10px 0 0}.price-note{font-size:12px;color:var(--muted)}.buy-btn{display:block;margin:22px auto 12px;padding:14px 18px;background:linear-gradient(180deg,#dfbd68,#bd943d);color:#17130a;font-weight:800;border-radius:7px;letter-spacing:.06em;text-transform:uppercase;font-size:12px}.buy-btn:hover{filter:brightness(1.08)}.purchase-steps{border-top:1px solid var(--line);margin-top:24px;padding-top:18px;text-align:left;font-size:12px;color:#c0c4ca}.purchase-steps div{margin:8px 0}
 .access{background:#0c1f39}.access-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.access-card{padding:22px;border-radius:10px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.04)}.access-card h3{margin:10px 0;font-size:16px}.access-card p{margin:0;color:#b9c7d8;font-size:13px}.access-icon{font-size:12px;color:var(--gold);letter-spacing:.15em}
 .faq{background:#0b0c0e}.faq-list{display:grid;gap:12px}.faq-item{border:1px solid var(--line);border-radius:9px;background:var(--panel);padding:20px}.faq-item h3{font-size:15px;margin:0 0 8px}.faq-item p{color:var(--muted);font-size:13px;margin:0}.footer{border-top:1px solid var(--line);padding:28px 0;background:#070809;color:#9da3aa;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-brand{color:#e5e7e9;letter-spacing:.12em;font-weight:700}.footer-links{display:flex;gap:18px;flex-wrap:wrap}.footer-links a:hover{color:var(--gold2)}
@@ -77,12 +77,19 @@ section{padding:76px 0;scroll-margin-top:75px}.eyebrow{font-size:11px;letter-spa
 </section>
 <section class="showcase" id="showcase">
   <div class="wrap"><div class="section-head"><div class="eyebrow">Software Showcase</div><h2>See the System in Operation.</h2><p>Explore the interface, dashboard and workflow through authentic views of the TBB software.</p></div>
-  <div class="showcase-panel showcase-image">
-  <video controls playsinline preload="metadata" style="width:100%;height:auto;display:block;">
-    <source src="gemini_generated_video_2928aa69.mp4" type="video/mp4">
-    Your browser does not support video playback.
-  </video>
-</div>
+  <div class="showcase-media-grid">
+    <figure class="showcase-media-card">
+      <img src="file_00000000260482118ec5499ed70ff401.png" alt="TBB software package and structured deployment interface" loading="lazy">
+      <figcaption>TBB Software — Structured Deployment Environment</figcaption>
+    </figure>
+    <figure class="showcase-media-card">
+      <video controls playsinline preload="metadata" poster="file_00000000260482118ec5499ed70ff401.png">
+        <source src="gemini_generated_video_6da06693.mp4" type="video/mp4">
+        Your browser does not support video playback.
+      </video>
+      <figcaption>TBB Software — Mobile Experience</figcaption>
+    </figure>
+  </div>
 </section>
 
 
