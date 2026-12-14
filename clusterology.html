@@ -77,4 +77,51 @@
 </section>
 </main>
 <footer><strong>TBB ECOSYSTEM</strong><small>STRUCTURE · EXECUTE · COMPLETE</small><p class="muted">© TBB Ecosystem. All rights reserved.</p></footer>
+
+<!-- TBB ECOSYSTEM MUSIC PLAYER -->
+<style>
+#tbb-music-player{position:fixed;right:16px;bottom:16px;z-index:9999;width:min(330px,calc(100vw - 32px));padding:12px 14px;background:rgba(15,19,22,.96);border:1px solid rgba(199,166,106,.55);border-radius:8px;box-shadow:0 8px 28px rgba(0,0,0,.35);color:#f2f3f4;font:12px/1.4 Arial, sans-serif;backdrop-filter:blur(12px)}
+#tbb-music-player .tbb-player-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+#tbb-music-player .tbb-track-name{font-weight:700;letter-spacing:.5px}
+#tbb-music-player .tbb-player-sub{color:#aeb7bd;font-size:10px;margin-top:2px}
+#tbb-music-player .tbb-player-controls{display:flex;align-items:center;gap:9px}
+#tbb-music-player button{background:transparent;color:#e0c68b;border:1px solid #746344;border-radius:4px;padding:6px 10px;font-size:11px;cursor:pointer}
+#tbb-music-player button:hover{background:rgba(199,166,106,.13)}
+#tbb-music-player input[type=range]{width:88px;accent-color:#c7a66a}
+#tbb-music-player .tbb-volume{display:flex;align-items:center;gap:6px;color:#b8c0c5;font-size:10px}
+@media(max-width:480px){#tbb-music-player{right:10px;bottom:10px;width:calc(100vw - 20px)}}
+</style>
+<aside id="tbb-music-player" aria-label="TBB Ecosystem background music">
+  <div class="tbb-player-top">
+    <div><div class="tbb-track-name">TBB ECOSYSTEM · MUSIC</div><div class="tbb-player-sub">The Art of Structure · Instrumental</div></div>
+    <button type="button" id="tbb-play" aria-label="Play music">PLAY</button>
+  </div>
+  <div class="tbb-player-controls">
+    <button type="button" id="tbb-mute" aria-label="Mute music">MUTE</button>
+    <label class="tbb-volume">VOLUME <input id="tbb-volume" type="range" min="0" max="1" step="0.05" value="0.35"></label>
+  </div>
+  <audio id="tbb-audio" preload="none" loop>
+    <source src="Executive%20Lounge.mp3" type="audio/mpeg">
+  </audio>
+</aside>
+<script>
+(function(){
+  const audio=document.getElementById('tbb-audio');
+  const play=document.getElementById('tbb-play');
+  const mute=document.getElementById('tbb-mute');
+  const volume=document.getElementById('tbb-volume');
+  if(!audio||!play||!mute||!volume)return;
+  let savedVolume=0.35, savedMuted=false;
+  try{savedVolume=parseFloat(localStorage.getItem('tbbMusicVolume')||'0.35');savedMuted=localStorage.getItem('tbbMusicMuted')==='true';}catch(e){}
+  if(!Number.isFinite(savedVolume))savedVolume=0.35;
+  audio.volume=Math.max(0,Math.min(1,savedVolume));audio.muted=savedMuted;
+  volume.value=audio.volume;mute.textContent=audio.muted?'UNMUTE':'MUTE';
+  function sync(){play.textContent=audio.paused?'PLAY':'PAUSE';play.setAttribute('aria-label',audio.paused?'Play music':'Pause music');}
+  play.addEventListener('click',async function(){if(audio.paused){try{await audio.play();}catch(e){play.textContent='RETRY';}}else{audio.pause();}sync();});
+  mute.addEventListener('click',function(){audio.muted=!audio.muted;mute.textContent=audio.muted?'UNMUTE':'MUTE';try{localStorage.setItem('tbbMusicMuted',String(audio.muted));}catch(e){}});
+  volume.addEventListener('input',function(){audio.volume=Number(volume.value);if(audio.volume>0&&audio.muted){audio.muted=false;mute.textContent='MUTE';}try{localStorage.setItem('tbbMusicVolume',String(audio.volume));localStorage.setItem('tbbMusicMuted',String(audio.muted));}catch(e){}});
+  audio.addEventListener('play',sync);audio.addEventListener('pause',sync);audio.addEventListener('ended',sync);sync();
+})();
+</script>
+
 </body></html>
