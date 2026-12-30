@@ -19,6 +19,15 @@
 .process-step{padding:20px;border:1px solid var(--line);background:rgba(255,255,255,.025)}
 .process-step strong{display:block;color:var(--gold);font:500 17px Cinzel,Georgia,serif;margin-bottom:8px}
 .process-step span{font-size:13px;color:var(--muted)}
+.trial-panel{max-width:760px;margin:0 auto;padding:28px;border:1px solid var(--line);background:rgba(255,255,255,.025)}
+.trial-form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.trial-form label{display:block;color:var(--gold2);font-size:12px;font-weight:600}
+.trial-form input,.trial-form textarea{display:block;width:100%;margin-top:7px;padding:12px 13px;border:1px solid var(--line);border-radius:3px;background:#10120f;color:var(--white);font:14px Inter,Arial,sans-serif}
+.trial-form input:focus,.trial-form textarea:focus{outline:2px solid var(--gold);outline-offset:2px}
+.trial-form .wide{grid-column:1/-1}
+.trial-form button{cursor:pointer}
+.form-note{font-size:12px;color:var(--muted);margin:12px 0 0}
+@media(max-width:650px){.trial-form{grid-template-columns:1fr}.trial-form .wide{grid-column:auto}}
 @media(max-width:650px){.gateway-grid,.process{grid-template-columns:1fr}.gateway-card p{min-height:0}}
 </style>
 </head>
@@ -59,8 +68,8 @@
         <article class="gateway-card">
           <p class="eyebrow">Trial access</p>
           <h3>Request Trial Access</h3>
-          <p>Request access to experience the TBB intelligent operating system. Trial access is issued following review of the request.</p>
-          <a class="btn" href="https://wa.me/27684864474?text=Hello%20TBB%20Ecosystem.%20I%20would%20like%20to%20request%20international%20trial%20access%20to%20TBB%20Core%20Engine." target="_blank" rel="noopener">Request Trial Access</a>
+          <p>Submit a short request. TBB will review it and respond through the contact details you provide.</p>
+          <a class="btn" href="#trial-request">Request Trial Access</a>
         </article>
         <article class="gateway-card">
           <p class="eyebrow">Subscription</p>
@@ -68,6 +77,38 @@
           <p>Visit the existing TBB membership page for subscription information. Payment and automatic account activation will be connected when the international subscription checkout is configured.</p>
           <a class="btn secondary" href="subscription.html">View Membership</a>
         </article>
+      </div>
+    </div>
+  </section>
+  <section id="trial-request">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Trial application</p>
+        <h2>Request TBB Trial Access</h2>
+        <p class="muted">Provide your details below. Submitting opens an addressed WhatsApp message to TBB for review; it does not automatically activate a trial.</p>
+      </div>
+      <div class="trial-panel">
+        <form class="trial-form" id="tbb-trial-form">
+          <label>Full name *
+            <input name="name" autocomplete="name" required maxlength="100" placeholder="Your full name">
+          </label>
+          <label>Email address *
+            <input name="email" type="email" autocomplete="email" required maxlength="160" placeholder="you@example.com">
+          </label>
+          <label>Country *
+            <input name="country" autocomplete="country-name" required maxlength="100" placeholder="Your country">
+          </label>
+          <label>Lottery or draw environment
+            <input name="lottery" maxlength="120" placeholder="Optional">
+          </label>
+          <label class="wide">What would you like to evaluate? (optional)
+            <textarea name="message" rows="3" maxlength="500" placeholder="Tell us briefly what you would like to test."></textarea>
+          </label>
+          <div class="wide">
+            <button class="btn" type="submit">Send Trial Access Request</button>
+            <p class="form-note">Your messaging app will open with the request details ready to send. TBB will review the request before issuing access. Do not include passwords, payment information or sensitive personal details.</p>
+          </div>
+        </form>
       </div>
     </div>
   </section>
@@ -92,5 +133,8 @@
   <p class="muted">Trial requests are handled through the official TBB contact channel.</p>
   <p><a href="index.html">Home</a> · <a href="contact.html">Contact</a></p>
 </footer>
+<script>
+document.getElementById("tbb-trial-form")?.addEventListener("submit",function(event){event.preventDefault();if(!this.reportValidity())return;const d=new FormData(this);const lines=["Hello TBB ECOSYSTEM. I would like to request international trial access to TBB Core Engine.","","Name: "+d.get("name"),"Email: "+d.get("email"),"Country: "+d.get("country"),"Lottery/draw environment: "+(d.get("lottery")||"Not specified"),"Additional information: "+(d.get("message")||"None")];window.open("https://wa.me/27684864474?text="+encodeURIComponent(lines.join("\n")),"_blank","noopener");});
+</script>
 </body>
 </html>
